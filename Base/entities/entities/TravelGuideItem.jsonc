@@ -1,0 +1,64 @@
+{
+  "name": "TravelGuideItem",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "restaurants",
+        "beaches",
+        "activities"
+      ],
+      "title": "Categor\u00eda",
+      "default": "restaurants"
+    },
+    "name": {
+      "type": "string",
+      "title": "Nombre",
+      "minLength": 2
+    },
+    "type": {
+      "type": "string",
+      "title": "Tipo (restaurantes)",
+      "description": "Ej: Comida t\u00edpica, Mariscos, Fusi\u00f3n"
+    },
+    "location": {
+      "type": "string",
+      "title": "Ubicaci\u00f3n"
+    },
+    "distance": {
+      "type": "string",
+      "title": "Distancia",
+      "description": "Ej: 20 min de Barra Honda"
+    },
+    "duration": {
+      "type": "string",
+      "title": "Duraci\u00f3n (actividades)",
+      "description": "Ej: Medio d\u00eda, 2 horas"
+    },
+    "desc": {
+      "type": "string",
+      "title": "Descripci\u00f3n"
+    },
+    "tag": {
+      "type": "string",
+      "title": "Etiqueta (playas)",
+      "description": "Ej: Frente a Casa Carrillo"
+    },
+    "order": {
+      "type": "number",
+      "title": "Orden",
+      "default": 0
+    },
+    "active": {
+      "type": "boolean",
+      "title": "Activo",
+      "default": true
+    }
+  },
+  "required": [
+    "category",
+    "name",
+    "desc"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "property": {
+      "type": "string",
+      "enum": [
+        "barra_honda",
+        "casa_carrillo"
+      ],
+      "title": "Unidad"
+    },
+    "guest_name": {
+      "type": "string",
+      "title": "Nombre del hu\u00e9sped",
+      "minLength": 2
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Correo electr\u00f3nico"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Tel\u00e9fono"
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Fecha de nacimiento"
+    },
+    "check_in": {
+      "type": "string",
+      "format": "date",
+      "title": "Llegada"
+    },
+    "check_out": {
+      "type": "string",
+      "format": "date",
+      "title": "Salida"
+    },
+    "adults": {
+      "type": "number",
+      "title": "Adultos",
+      "default": 1,
+      "minimum": 1
+    },
+    "children": {
+      "type": "number",
+      "title": "Ni\u00f1os",
+      "default": 0,
+      "minimum": 0
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notas"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "title": "Estado"
+    }
+  },
+  "required": [
+    "property",
+    "guest_name",
+    "phone",
+    "email",
+    "check_in",
+    "check_out"
+  ]
+}

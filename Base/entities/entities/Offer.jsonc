@@ -1,0 +1,70 @@
+{
+  "name": "Offer",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo",
+      "minLength": 3
+    },
+    "description": {
+      "type": "string",
+      "title": "Descripci\u00f3n",
+      "description": "Texto de la promoci\u00f3n que ver\u00e1n los suscriptores"
+    },
+    "discount_type": {
+      "type": "string",
+      "enum": [
+        "percent",
+        "fixed",
+        "nights"
+      ],
+      "default": "percent",
+      "title": "Tipo de descuento",
+      "description": "Porcentaje, monto fijo o noches gratis"
+    },
+    "discount_value": {
+      "type": "number",
+      "title": "Valor del descuento",
+      "description": "Ej: 15 (%), 50 (USD), 2 (noches)"
+    },
+    "property": {
+      "type": "string",
+      "enum": [
+        "barra_honda",
+        "casa_carrillo",
+        "both"
+      ],
+      "default": "both",
+      "title": "Propiedad"
+    },
+    "promo_code": {
+      "type": "string",
+      "title": "C\u00f3digo promocional",
+      "description": "Ej: VERANO15"
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date",
+      "title": "V\u00e1lido desde"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date",
+      "title": "V\u00e1lido hasta"
+    },
+    "active": {
+      "type": "boolean",
+      "title": "Activa",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "description",
+    "discount_type",
+    "discount_value",
+    "valid_from",
+    "valid_until"
+  ]
+}

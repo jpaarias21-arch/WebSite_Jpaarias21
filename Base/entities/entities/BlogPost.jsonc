@@ -1,0 +1,68 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo",
+      "minLength": 3
+    },
+    "slug": {
+      "type": "string",
+      "title": "Slug (URL)",
+      "description": "Identificador para la URL, ej: mejores-epocas-visitar"
+    },
+    "excerpt": {
+      "type": "string",
+      "title": "Resumen",
+      "description": "Texto corto que aparece en la lista de art\u00edculos"
+    },
+    "content": {
+      "type": "string",
+      "title": "Contenido",
+      "description": "Texto completo del art\u00edculo (puedes usar Markdown)"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "consejos",
+        "mejor-epoca",
+        "recomendaciones",
+        "experiencias"
+      ],
+      "default": "consejos",
+      "title": "Categor\u00eda"
+    },
+    "cover_image": {
+      "type": "string",
+      "title": "Imagen de portada (URL)"
+    },
+    "read_time": {
+      "type": "number",
+      "title": "Minutos de lectura",
+      "default": 5
+    },
+    "author": {
+      "type": "string",
+      "title": "Autor",
+      "default": "Equipo CasaCarrillo"
+    },
+    "featured": {
+      "type": "boolean",
+      "title": "Destacado",
+      "default": false
+    },
+    "published": {
+      "type": "boolean",
+      "title": "Publicado",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "slug",
+    "excerpt",
+    "content",
+    "category"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Subscriber",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Correo electr\u00f3nico"
+    },
+    "name": {
+      "type": "string",
+      "title": "Nombre (opcional)"
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Fecha de nacimiento (opcional)"
+    },
+    "interest": {
+      "type": "string",
+      "enum": [
+        "barra_honda",
+        "casa_carrillo",
+        "ambas"
+      ],
+      "default": "ambas",
+      "title": "Propiedad de inter\u00e9s"
+    },
+    "active": {
+      "type": "boolean",
+      "title": "Activo",
+      "default": true
+    }
+  },
+  "required": [
+    "email"
+  ]
+}

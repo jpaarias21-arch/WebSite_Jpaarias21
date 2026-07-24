@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/api/base44Client": ["./src/api/api/baseclient.js"],
+      "@/lib/*": ["./lib/*"],
+      "@/components/*": ["./src/api/components/*"],
+      "@/components/admin/*": ["./admin/*"],
+      "@/components/admin/BookingsSummary": ["./admin/BookingSummary.jsx"],
+      "@/components/ui/*": ["./src/ui/*"],
+      "@/components/Navbar": ["./src/api/components/navbar.jsx"],
+      "@/api/*": ["./src/api/api/*", "./src/api/*"],
+      "@/*": ["./src/*"]
+    },
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["esnext", "dom"],
+    "target": "esnext",
+    "checkJs": false,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "ignoreDeprecations": "6.0",
+    "types": []
+  },
+  "include": [
+    "src/api/components/**/*.jsx",
+    "lib/pages/**/*.jsx",
+    "lib/**/*.js",
+    "admin/**/*.jsx",
+    "src/api/api/**/*.js",
+    "App.jsx",
+    "main.jsx"
+  ],
+  "exclude": ["node_modules", "dist"]
+} 
